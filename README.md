@@ -123,11 +123,8 @@ SQLite
 
 ## Connect With Me
 
-LinkedIn:
-(your linkedin)
-
 Email:
-(your email)
+sshivaum@gmail.com
 
-Portfolio:
-(your portfolio)
+
+
