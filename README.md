@@ -1,130 +1,31 @@
-# Hi there 👋 I'm Shivaum Sharma
+Shivaum Sharma
 
-Computer Science Engineering (Data Science) @ Manipal University Bengaluru
+Final-year CS student @ Manipal (Data Science) | Building AI products for law & finance | sshivaum@gmail.com
 
-🚀 Building AI products at the intersection of Law, Finance, and Data Science.
+I'm obsessed with LLMs and agentic systems. Currently scaling DigiNyaya (AI legal assistant for India) and leading the MAHE Innovation Centre.
 
----
+What I'm working on
 
-## About Me
+DigiNyaya — AI legal assistant
+Python • FastAPI • React • LangChain • RAG • Gemini/OpenAI
+Legal document analysis, FIR guidance, rights awareness, multilingual support.
 
-• AI & Machine Learning
-• Financial Analytics
-• Full Stack Development
-• Data Science
-• Business Intelligence
-
-Currently building **DigiNyaya** — an Indian Legal AI Platform powered by LLMs.
-
----
-
-## Featured Projects
-
-### 🏛 DigiNyaya
-AI-powered legal assistant for Indian citizens.
-
-Tech:
-Python • FastAPI • React • PostgreSQL • LangChain • RAG • Gemini/OpenAI
-
-Features
-- Legal document analysis
-- FIR guidance
-- Rights awareness
-- Multilingual support
-- AI legal assistant
-
----
-
-### 📈 FinSight AI
-Autonomous Financial Research Platform.
-
-Tech:
+FinSight AI — Autonomous equity research
 Python • LangChain • ChromaDB • FinBERT • Streamlit
+DCF valuation, earnings sentiment, financial report generation.
 
-Features
-- DCF valuation
-- Earnings sentiment analysis
-- Financial report generation
-- RAG-powered research
+DCF Valuation Engine — Intrinsic value calculator
+FCFF forecasting, WACC calculation, sensitivity analysis.
 
----
+Amazon Financial Analytics — BI dashboard
+SQL • Python • Power BI | Revenue forecasting, KPI tracking, trend analysis.
 
-### 💰 DCF Valuation Engine
+Stack
 
-Python engine that calculates intrinsic stock value using Discounted Cash Flow analysis.
-
-- FCFF Forecasting
-- WACC Calculation
-- Sensitivity Analysis
-- Automated Financial Data Fetching
-
----
-
-### 📊 Amazon Financial Analytics
-
-Business Intelligence dashboard analyzing Amazon's financial performance (2020–2024).
-
-Stack:
-SQL • Python • Power BI • Streamlit
-
-Features
-- KPI Dashboard
-- Revenue Forecasting
-- Financial Trend Analysis
-- Interactive Visualizations
-
----
-
-## Tech Stack
-
-Languages
-
-Python • SQL • Java • JavaScript • HTML • CSS
-
-Frameworks
-
-FastAPI
-Flask
-Streamlit
-React
-
-AI
-
-LangChain
-Transformers
-SentenceTransformers
-ChromaDB
-FAISS
-
-Data
-
-Pandas
-NumPy
-Scikit-learn
-Power BI
-Excel
-
-Database
-
-PostgreSQL
-MongoDB
-SQLite
-
----
-
-## Currently Learning
-
-- Large Language Models
-- Agentic AI Systems
-- MLOps
-- Scalable Backend Systems
-
----
-
-## Connect With Me
-
-Email:
-sshivaum@gmail.com
-
+Languages: Python, SQL, JavaScript
+Frameworks: FastAPI, Flask, React, Streamlit
+AI/ML: LangChain, Transformers, SentenceTransformers, ChromaDB, FAISS
+Data: Pandas, NumPy, Scikit-learn
+Databases: PostgreSQL, MongoDB
 
 
