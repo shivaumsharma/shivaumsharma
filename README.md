@@ -47,8 +47,17 @@ Finds groups of fake accounts abusing promo and referral offers, by looking at w
 **[Nexus](https://github.com/shivaumsharma/Nexus)** ([case study](https://shivaumsharma.github.io/work/nexus.html))<br>
 Works out what else breaks when one system or supplier fails, and what to fix first. It started as my internship project at BHEL. I wrote the graph algorithms myself instead of using a library.
 
-**DigiNyaya** ([case study](https://shivaumsharma.github.io/work/diginyaya.html), code is private)<br>
-A prototype where five AI agents draft resolutions for routine civil disputes and pass weak or contested cases to a person. Evaluated on 23,841 archived district-court judgments.
+**DigiNyaya** ([case study](https://shivaumsharma.github.io/work/diginyaya.html))<br>
+A prototype for small money disputes in India, like an unpaid invoice, a refund or a bounced cheque, where hiring a lawyer costs too much. Both sides submit their evidence, and five AI agents read the claim, find similar past judgments, weigh both sides, propose a settlement and draft the resolution.
+
+- **When a person decides:** a safety gate passes weak, out-of-scope or contested cases to a human reviewer. The AI is never allowed to dismiss a case on its own.
+- **No invented numbers or citations:** amounts are limited by a set of 217 past judgments, and only citations it actually retrieved are kept.
+- **Records:** every step goes into a log where later changes can be detected.
+- **For the people using it:** the interface is in 11 Indian languages, evidence can be scanned or spoken, and proposals can be read aloud. Decisions run in English for now.
+- **How it tested:** on 603 contested court cases it wasn't tuned on, it answered 93% and picked the right winner in 80.1% of those. Always picking the claimant gets 79.4%, so that part isn't much help yet. Routing works better: it sends 43% of those cases to a person, and they include 79% of the ones the claimant lost.
+- **Built with:** Python, FastAPI, React, TypeScript, PostgreSQL, Sarvam AI, AWS and Terraform. It has no live users.
+
+The code is private right now because the research papers are still in progress.
 
 ---
 
