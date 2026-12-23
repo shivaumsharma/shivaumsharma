@@ -1,10 +1,40 @@
+<div align="center">
+
 # Shivaum Shekhar Sharma
 
-Final-year B.Tech student in Computer Science (Data Science) at Manipal Institute of Technology, Bengaluru, graduating in 2027. I build AI agents, retrieval systems and graph tools, mostly in Python and TypeScript.
+AI Engineer • Final Year Data Science Student
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-C2410C?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://shivaumsharma.github.io) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shivaum-sharma) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sshivaum@gmail.com)
+
+</div>
+
+---
+
+## About
+
+I'm a final-year B.Tech student in Computer Science (Data Science) at Manipal Institute of Technology, Bengaluru, graduating in 2027. I build AI agents, retrieval systems and graph tools.
 
 I'm looking for AI/ML engineering, AI validation or product roles.
 
-[Website](https://shivaumsharma.github.io) · [LinkedIn](https://www.linkedin.com/in/shivaum-sharma) · sshivaum@gmail.com
+---
+
+## Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+
+---
+
+## AI and data
+
+![RAG](https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge) ![LLM agents](https://img.shields.io/badge/LLM%20agents-8250DF?style=for-the-badge) ![FinBERT](https://img.shields.io/badge/FinBERT-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![ChromaDB](https://img.shields.io/badge/ChromaDB-E4572E?style=for-the-badge) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NetworkX](https://img.shields.io/badge/NetworkX-2C7FB8?style=for-the-badge) ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-C99A00?style=for-the-badge)
+
+---
+
+## Development
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+---
 
 ## Projects
 
@@ -20,10 +50,14 @@ Works out what else breaks when one system or supplier fails, and what to fix fi
 **DigiNyaya** ([case study](https://shivaumsharma.github.io/work/diginyaya.html), code is private)<br>
 A prototype where five AI agents draft resolutions for routine civil disputes and pass weak or contested cases to a person. Evaluated on 23,841 archived district-court judgments.
 
+---
+
 ## Research
 
 - [Does an LLM Know More Than the Type of Suit?](https://github.com/shivaumsharma/district-court-default-decrees) Tests whether language models predict Indian district-court outcomes any better than the case type alone.
 - [DreamChannel](https://github.com/shivaumsharma/dreamchannel) People can signal from inside a lucid dream by moving their eyes. This measures how often detectors see a signal that isn't there. Preprint, not peer reviewed. The main check was [registered on OSF](https://osf.io/cr2yd/) before I ran it.
+
+---
 
 ## Open source
 
@@ -34,6 +68,8 @@ Merged so far:
 - vectorbt: [docs fixes](https://github.com/polakowo/vectorbt/pull/937)
 
 I also have pull requests in review at Rucio, Panel, eventyay and vectorbt.
+
+---
 
 ## Work
 
