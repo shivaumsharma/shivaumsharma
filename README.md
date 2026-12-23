@@ -38,13 +38,15 @@ I'm looking for AI/ML engineering, AI validation or product roles.
 
 ## Projects
 
+The live demos run on free hosting, so the first load can take a minute.
+
 **[FinSight AI](https://github.com/shivaumsharma/FinSight-AI)** ([demo with saved reports](https://web-ten-blond-39.vercel.app), [case study](https://shivaumsharma.github.io/work/finsight.html))<br>
 Ask about a listed company and it writes a research report with a DCF valuation. An earlier version showed 70% accuracy, until I noticed that only measured agreement with analysts. Measured against what the stocks did over the next 12 months, it gets 38.6%, and always saying "buy" gets 58.4%. That comparison is now on every report.
 
-**[Argus](https://github.com/shivaumsharma/argus)** ([case study](https://shivaumsharma.github.io/work/argus.html))<br>
+**[Argus](https://github.com/shivaumsharma/argus)** ([live demo](https://argus-fraud-demo.onrender.com), [case study](https://shivaumsharma.github.io/work/argus.html))<br>
 Finds groups of fake accounts abusing promo and referral offers, by looking at what the accounts share: devices, payment methods, referral chains. On YelpChi, a real dataset of fake reviews, 99.2% of what it flags is right, but it only finds 17% of the fakes. Built for the Razorpay AI Buildathon 2026.
 
-**[Nexus](https://github.com/shivaumsharma/Nexus)** ([case study](https://shivaumsharma.github.io/work/nexus.html))<br>
+**[Nexus](https://github.com/shivaumsharma/Nexus)** ([live demo](https://nexus-bhel-demo.onrender.com), [case study](https://shivaumsharma.github.io/work/nexus.html))<br>
 Works out what else breaks when one system or supplier fails, and what to fix first. It started as my internship project at BHEL. I wrote the graph algorithms myself instead of using a library.
 
 **DigiNyaya** ([case study](https://shivaumsharma.github.io/work/diginyaya.html))<br>
